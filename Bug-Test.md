@@ -1,1 +1,0 @@
-Here the developers write about the bugs found.

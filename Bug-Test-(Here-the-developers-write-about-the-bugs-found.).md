@@ -1,0 +1,1 @@
+After clicking on the like button, a mark appears that the like has been set, but after the restart, the like disappears and you need to put it again.
